@@ -123,4 +123,4 @@ Skill lists get messy if you add too many. A stale plan is worse than none, so k
 
 ## License
 
-No license file is included. The owner has not chosen one yet. Add a license if this repo should be reused outside the team.
+This project is [MIT licensed](LICENSE).
