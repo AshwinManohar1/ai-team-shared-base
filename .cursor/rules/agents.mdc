@@ -1,0 +1,6 @@
+---
+description: Pointer to the shared team rules in AGENTS.md
+alwaysApply: true
+---
+
+Follow AGENTS.md at the repository root. That file is the shared team rules. Do not copy those rules into this file.

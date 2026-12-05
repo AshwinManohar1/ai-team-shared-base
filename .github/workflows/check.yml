@@ -1,0 +1,19 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install jq and PyYAML
+        run: sudo apt-get update && sudo apt-get install -y jq python3-yaml
+      - name: Run team checks
+        run: bash scripts/check.sh

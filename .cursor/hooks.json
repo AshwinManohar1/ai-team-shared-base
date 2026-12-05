@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "./scripts/agent-guard.sh",
+        "timeout": 15,
+        "failClosed": true
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": "./scripts/agent-guard.sh",
+        "timeout": 15,
+        "failClosed": true
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": "./scripts/agent-guard.sh",
+        "timeout": 15,
+        "failClosed": true,
+        "matcher": "Shell|Read|Write|Delete"
+      }
+    ]
+  }
+}
