@@ -1,0 +1,10 @@
+{
+  "name": "ai-team-shared-base",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "bash scripts/install-lefthook.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}

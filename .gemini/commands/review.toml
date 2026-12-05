@@ -1,0 +1,9 @@
+description = "Review the current change the way a teammate would."
+prompt = """
+Use the project /review skill if it is available, or follow AGENTS.md.
+
+Review the current change (staged and unstaged, or the commits being pushed).
+Read the related code, not only the diff.
+Answer: How did we arrive at this? Did we read the related code? Is this consistent with the rest of the repo? Was the plan in docs/plans updated?
+Report only concrete problems, with file paths.
+"""

@@ -1,0 +1,13 @@
+# `jobs` needs Lefthook 1.10.0 or newer.
+# https://lefthook.dev/configuration/jobs/
+min_version: 1.10.0
+
+pre-commit:
+  jobs:
+    - name: check
+      run: scripts/check.sh --staged
+
+pre-push:
+  jobs:
+    - name: review
+      run: scripts/review.sh

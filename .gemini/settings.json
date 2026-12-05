@@ -1,0 +1,23 @@
+{
+  "context": {
+    "fileName": ["AGENTS.md", "GEMINI.md"]
+  },
+  "hooksConfig": {
+    "enabled": true
+  },
+  "hooks": {
+    "BeforeTool": [
+      {
+        "matcher": "run_shell_command|write_file|replace|read_file",
+        "hooks": [
+          {
+            "name": "agent-guard",
+            "type": "command",
+            "command": "$GEMINI_PROJECT_DIR/scripts/agent-guard.sh",
+            "timeout": 15000
+          }
+        ]
+      }
+    ]
+  }
+}

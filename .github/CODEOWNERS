@@ -1,0 +1,15 @@
+# Replace AshwinManohar1 if maintainers change.
+* @AshwinManohar1
+AGENTS.md @AshwinManohar1
+CLAUDE.md @AshwinManohar1
+GEMINI.md @AshwinManohar1
+.agents/ @AshwinManohar1
+.claude/ @AshwinManohar1
+.cursor/ @AshwinManohar1
+.gemini/ @AshwinManohar1
+.mcp.json @AshwinManohar1
+scripts/ @AshwinManohar1
+docs/plans/ @AshwinManohar1
+docs/adr/ @AshwinManohar1
+.github/ @AshwinManohar1
+lefthook.yml @AshwinManohar1
