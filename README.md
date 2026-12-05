@@ -4,7 +4,7 @@ A shared base for a team that uses AI coding agents (Claude Code, Gemini CLI, Co
 
 The problem is simple. The code can compile and the tests can pass, and a reviewer still cannot see how the change was made. If the rules, skills, and decisions live in one person's chat, the review is a guess.
 
-This repo is the companion to [Team Collaboration With AI Coding Agents: Same Rules, Same Skills, Same Hooks for Everyone]([MEDIUM LINK]).
+This repo is the companion to [Team Collaboration With AI Coding Agents: Same Rules, Same Skills, Same Hooks for Everyone](https://medium.com/@ashwindevelops/team-collaboration-with-ai-coding-agents-same-rules-same-skills-same-hooks-for-everyone-ba8dfa3d7cdd). [Also on Substack](https://ashwinmanohar.substack.com/p/team-collaboration-with-ai-coding).
 
 Repo: https://github.com/AshwinManohar1/ai-team-shared-base
 
